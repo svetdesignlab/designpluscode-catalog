@@ -1082,3 +1082,89 @@ function initRevealAnimations() {
 
 renderProjects();
 initRevealAnimations();
+
+/* =========================================
+   СОГЛАСИЕ COOKIE И НАСТРОЙКИ КОНФИДЕНЦИАЛЬНОСТИ
+========================================= */
+
+(function initCookiePreferences() {
+  const notice = document.getElementById("cookieNotice");
+  const acceptButton = document.getElementById("cookieAccept");
+  const rejectButton = document.getElementById("cookieReject");
+  const settings = document.getElementById("privacySettings");
+  const openSettingsButton = document.getElementById("cookieSettingsOpen");
+  const reopenSettingsButton = document.getElementById("privacySettingsReopen");
+  const closeSettingsButton = document.getElementById("privacySettingsClose");
+  const saveSettingsButton = document.getElementById("cookieSaveSettings");
+  const rejectSettingsButton = document.getElementById("cookieRejectSettings");
+  const optionalCookies = document.getElementById("optionalCookies");
+  const storageKey = "dpcCatalogCookieConsent";
+
+  if (!notice || !settings) return;
+
+  let savedConsent = null;
+
+  try {
+    savedConsent = localStorage.getItem(storageKey);
+  } catch (error) {
+    savedConsent = null;
+  }
+
+  if (!savedConsent) {
+    notice.hidden = false;
+  } else {
+    notice.hidden = true;
+  }
+
+  function saveConsent(allowOptional) {
+    const value = allowOptional ? "accepted" : "rejected";
+
+    try {
+      localStorage.setItem(storageKey, value);
+    } catch (error) {
+      // При недоступном localStorage выбор действует до закрытия страницы.
+    }
+
+    notice.hidden = true;
+    closeSettings();
+  }
+
+  function openSettings() {
+    let current = null;
+
+    try {
+      current = localStorage.getItem(storageKey);
+    } catch (error) {
+      current = null;
+    }
+
+    optionalCookies.checked = current === "accepted";
+    settings.classList.add("is-open");
+    settings.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeSettings() {
+    settings.classList.remove("is-open");
+    settings.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  acceptButton?.addEventListener("click", () => saveConsent(true));
+  rejectButton?.addEventListener("click", () => saveConsent(false));
+  openSettingsButton?.addEventListener("click", openSettings);
+  reopenSettingsButton?.addEventListener("click", openSettings);
+  closeSettingsButton?.addEventListener("click", closeSettings);
+  saveSettingsButton?.addEventListener("click", () => saveConsent(optionalCookies.checked));
+  rejectSettingsButton?.addEventListener("click", () => saveConsent(false));
+
+  settings.querySelectorAll("[data-close-privacy-settings]").forEach((element) => {
+    element.addEventListener("click", closeSettings);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && settings.classList.contains("is-open")) {
+      closeSettings();
+    }
+  });
+})();
