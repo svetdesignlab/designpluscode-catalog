@@ -72,7 +72,7 @@ const projects = [
 
   {
     id: 3,
-    title: "Северный квартал",
+    title: "СЕВЕРНЫЙ КВАРТАЛ",
     category: "landing",
     categoryName: "Лендинг",
     type: "Одностраничный сайт",
@@ -81,9 +81,9 @@ const projects = [
     description:
       "Концептуальный сайт городского квартала. Архитектура, пространства и современная городская среда в единой визуальной концепции.",
 
-    previewTitle: "АРХИТЕКТУРА<br>И СРЕДА",
-    previewLabel: "ПРОСТРАНСТВА КВАРТАЛА",
-    previewClass: "services",
+    previewTitle: "ГОРОДСКОЙ<br>КВАРТАЛ",
+    previewLabel: "СЕВЕРНЫЙ КВАРТАЛ",
+    previewClass: "construction",
 
     image: "images/sever-store.png",
 
@@ -92,56 +92,62 @@ const projects = [
 
   {
     id: 4,
-    title: "Сайт эксперта",
-    category: "landing",
-    categoryName: "Лендинг",
-    type: "Одностраничный сайт",
-    status: "Дизайн-концепция",
+    title: "ЛАД — личные финансы",
+    category: "apps",
+    categoryName: "Веб-приложение",
+    type: "Цифровой инструмент",
+    status: "Готово",
 
     description:
-      "Концепция персонального сайта для эксперта с презентацией опыта, направлений работы и услуг.",
+      "Концепция цифрового сервиса для управления бюджетом, планирования расходов, отслеживания финансовых целей и контроля личных финансов.",
 
-    previewTitle: "ВАШ<br>ОПЫТ",
-    previewLabel: "ЛИЧНЫЙ БРЕНД",
-    previewClass: "blog",
+    previewTitle: "ФИНАНСЫ<br>ПОД КОНТРОЛЕМ",
+    previewLabel: "СЕРВИС ЛАД",
+    previewClass: "app",
 
-    demoUrl: ""
+    image: "images/lad.png",
+
+    demoUrl: "https://lad.designpluscode.ru/"
   },
 
   {
     id: 5,
-    title: "Сайт туристического проекта",
-    category: "services",
-    categoryName: "Сайт услуг",
-    type: "Многостраничный сайт",
-    status: "Дизайн-концепция",
+    title: "Метрика — маркетинг и аналитика",
+    category: "apps",
+    categoryName: "Веб-приложение",
+    type: "Цифровой инструмент",
+    status: "Готово",
 
     description:
-      "Концепция сайта туристического направления с презентацией предложений, маршрутов и условий бронирования.",
+      "Концепция платформы для планирования рекламных кампаний, управления бюджетами, аналитики и оценки эффективности маркетинга.",
 
-    previewTitle: "ОТКРОЙТЕ<br>НОВЫЕ МЕСТА",
-    previewLabel: "ТУРИСТИЧЕСКИЙ ПРОЕКТ",
-    previewClass: "services",
+    previewTitle: "МАРКЕТИНГ<br>В ЦИФРАХ",
+    previewLabel: "ПЛАТФОРМА МЕТРИКА",
+    previewClass: "app",
 
-    demoUrl: ""
+    image: "images/marketing-analytics.png",
+
+    demoUrl: "https://marketing-analytics.designpluscode.ru/"
   },
 
   {
     id: 6,
-    title: "Цифровой сервис",
-    category: "apps",
-    categoryName: "Веб-приложение",
-    type: "Интерактивный продукт",
-    status: "Дизайн-концепция",
+    title: "НОЁЛ — праздничный декор",
+    category: "shop",
+    categoryName: "Интернет-магазин",
+    type: "Каталог товаров",
+    status: "Готово",
 
     description:
-      "Концепция цифрового продукта с интерфейсом, пользовательскими сценариями и структурой основных экранов.",
+      "Сайт праздничного магазина с авторской визуальной концепцией, сезонными коллекциями и адаптивным дизайном.",
 
-    previewTitle: "УМНЫЕ<br>РЕШЕНИЯ",
-    previewLabel: "ЦИФРОВОЙ СЕРВИС",
-    previewClass: "app",
+    previewTitle: "ПРАЗДНИК<br>В ДЕТАЛЯХ",
+    previewLabel: "МАГАЗИН НОЁЛ",
+    previewClass: "shop",
 
-    demoUrl: ""
+    image: "images/noel.png",
+
+    demoUrl: "https://noel.designpluscode.ru/"
   },
 
   {
