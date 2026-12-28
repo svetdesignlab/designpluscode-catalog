@@ -2854,3 +2854,46 @@ img {
 .footer__bottom .footer__policy { color: #8b99aa; transition: color var(--transition); }
 .footer__bottom .footer__policy:hover { color: var(--cyan); }
 @media (max-width: 760px) { .footer__bottom { flex-wrap: wrap; padding: 15px 0; } }
+
+/* =========================================
+   АКТИВНЫЕ ССЫЛКИ — СТРАНИЦА ПОЛИТИКИ
+========================================= */
+
+/* Все ссылки внутри документа */
+.privacy-page a,
+.privacy-page a:visited,
+.privacy-index nav a,
+.privacy-index nav a:visited {
+  color: var(--cyan);
+  transition: color var(--transition), transform var(--transition);
+}
+
+/* Наведение и фокус */
+.privacy-page a:hover,
+.privacy-page a:focus-visible,
+.privacy-index nav a:hover,
+.privacy-index nav a:focus-visible {
+  color: var(--text);
+}
+
+/* Видимый фокус при навигации с клавиатуры */
+.privacy-page a:focus-visible,
+.privacy-index nav a:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+/* Почта и телефон — перенос длинных адресов на мобильных */
+.privacy-page a[href^="mailto:"],
+.privacy-page a[href^="tel:"] {
+  color: var(--cyan);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Цвет контактов при наведении */
+.privacy-page a[href^="mailto:"]:hover,
+.privacy-page a[href^="tel:"]:hover {
+  color: var(--text);
+}
