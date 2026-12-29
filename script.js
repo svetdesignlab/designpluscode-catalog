@@ -1,3 +1,4 @@
+
 /* =========================================
    ДИЗАЙНПЛЮСКОД
    Логика сайта
@@ -9,23 +10,13 @@
 ========================================= */
 
 const SITE_CONFIG = {
-  contactEmail: ""
+  contactEmail: "designpluscode.ru@yandex.ru"
 };
 
 
-/*
-  КАТАЛОГ ПРОЕКТОВ
-
-  category:
-  landing / corporate / shop / blog / services / apps
-
-  demoUrl:
-  ссылка на опубликованный сайт.
-
-  Если ссылки пока нет, кнопка просмотра
-  будет отображаться неактивной.
-*/
-
+/* =========================================
+   КАТАЛОГ ПРОЕКТОВ
+========================================= */
 
 const projects = [
 
@@ -36,17 +27,13 @@ const projects = [
     categoryName: "Лендинг",
     type: "Одностраничный сайт",
     status: "Готово",
-
     description:
       "Концептуальный сайт платформы подбора специалистов для работодателей и соискателей, формирования команд и развития бизнеса.",
-
     previewTitle: "СИЛЬНЫЙ<br>СОСТАВ",
     previewLabel: "ПЛАТФОРМА ТАЛАНТОВ",
     previewClass: "services",
-
     image: "images/sostav.png",
-    imageAlt: "images/sostav1a.png",
-
+    imageAlt: "СОСТАВ — платформа талантов",
     demoUrl: "https://svetdesignlab.github.io/sostav-platform/"
   },
 
@@ -57,16 +44,13 @@ const projects = [
     categoryName: "Лендинг",
     type: "Одностраничный сайт",
     status: "Готово",
-
     description:
       "Концептуальный сайт авторской кофейни. Кофейное меню, авторские напитки и атмосфера заведения в единой визуальной концепции.",
-
     previewTitle: "АВТОРСКИЙ<br>КОФЕ",
     previewLabel: "КОФЕЙНЯ ЗЕРНО",
     previewClass: "services",
-
     image: "images/zerno.png",
-
+    imageAlt: "ЗЕРНО — авторская кофейня",
     demoUrl: "https://svetdesignlab.github.io/ZERNO"
   },
 
@@ -77,16 +61,13 @@ const projects = [
     categoryName: "Лендинг",
     type: "Одностраничный сайт",
     status: "Готово",
-
     description:
       "Концептуальный сайт городского квартала. Архитектура, пространства и современная городская среда в единой визуальной концепции.",
-
     previewTitle: "ГОРОДСКОЙ<br>КВАРТАЛ",
     previewLabel: "СЕВЕРНЫЙ КВАРТАЛ",
     previewClass: "construction",
-
     image: "images/sever-store.png",
-
+    imageAlt: "СЕВЕРНЫЙ КВАРТАЛ",
     demoUrl: "https://svetdesignlab.github.io/sever-store/"
   },
 
@@ -97,16 +78,13 @@ const projects = [
     categoryName: "Веб-приложение",
     type: "Цифровой инструмент",
     status: "Готово",
-
     description:
       "Концепция цифрового сервиса для управления бюджетом, планирования расходов, отслеживания финансовых целей и контроля личных финансов.",
-
     previewTitle: "ФИНАНСЫ<br>ПОД КОНТРОЛЕМ",
     previewLabel: "СЕРВИС ЛАД",
     previewClass: "app",
-
     image: "images/lad.png",
-
+    imageAlt: "ЛАД — сервис личных финансов",
     demoUrl: "https://lad.designpluscode.ru/"
   },
 
@@ -117,16 +95,13 @@ const projects = [
     categoryName: "Веб-приложение",
     type: "Цифровой инструмент",
     status: "Готово",
-
     description:
       "Концепция платформы для планирования рекламных кампаний, управления бюджетами, аналитики и оценки эффективности маркетинга.",
-
     previewTitle: "МАРКЕТИНГ<br>В ЦИФРАХ",
     previewLabel: "ПЛАТФОРМА МЕТРИКА",
     previewClass: "app",
-
     image: "images/marketing-analytics.png",
-
+    imageAlt: "Метрика — маркетинг и аналитика",
     demoUrl: "https://marketing-analytics.designpluscode.ru/"
   },
 
@@ -137,16 +112,13 @@ const projects = [
     categoryName: "Интернет-магазин",
     type: "Каталог товаров",
     status: "Готово",
-
     description:
       "Сайт праздничного магазина с авторской визуальной концепцией, сезонными коллекциями и адаптивным дизайном.",
-
     previewTitle: "ПРАЗДНИК<br>В ДЕТАЛЯХ",
     previewLabel: "МАГАЗИН НОЁЛ",
     previewClass: "shop",
-
     image: "images/noel.png",
-
+    imageAlt: "НОЁЛ — праздничный декор",
     demoUrl: "https://noel.designpluscode.ru/"
   },
 
@@ -157,14 +129,11 @@ const projects = [
     categoryName: "Блог и медиа",
     type: "Информационный сайт",
     status: "Дизайн-концепция",
-
     description:
       "Концепция информационного проекта с публикациями, тематическими разделами и удобной навигацией.",
-
     previewTitle: "ИДЕИ<br>И ИСТОРИИ",
     previewLabel: "ИНФОРМАЦИОННЫЙ ПОРТАЛ",
     previewClass: "blog",
-
     demoUrl: ""
   },
 
@@ -175,14 +144,11 @@ const projects = [
     categoryName: "Лендинг",
     type: "Одностраничный сайт",
     status: "Дизайн-концепция",
-
     description:
       "Концепция посадочной страницы для студии с презентацией предложений, преимуществ и контактной формы.",
-
     previewTitle: "СОЗДАВАЙТЕ<br>НОВОЕ",
     previewLabel: "СТУДИЯ УСЛУГ",
     previewClass: "services",
-
     demoUrl: ""
   },
 
@@ -193,19 +159,15 @@ const projects = [
     categoryName: "Веб-приложение",
     type: "Цифровой инструмент",
     status: "Дизайн-концепция",
-
     description:
       "Концепция интерфейса цифрового инструмента для решения рабочих задач бизнеса.",
-
     previewTitle: "УПРАВЛЯЙТЕ<br>ПРОСТО",
     previewLabel: "СЕРВИС ДЛЯ БИЗНЕСА",
     previewClass: "app",
-
     demoUrl: ""
   }
 
 ];
-
 
 
 /* =========================================
@@ -238,14 +200,12 @@ const contactForm = document.getElementById("contactForm");
 const formNotice = document.getElementById("formNotice");
 
 
-
 /* =========================================
    СОСТОЯНИЕ КАТАЛОГА
 ========================================= */
 
 let activeFilter = "all";
 let searchQuery = "";
-
 
 
 /* =========================================
@@ -261,7 +221,7 @@ function createProjectPreview(project) {
         <img
           class="project-preview__image"
           src="${project.image}"
-          alt="${project.title}"
+          alt="${project.imageAlt || project.title}"
           loading="lazy"
         >
       </div>
@@ -309,7 +269,6 @@ function createProjectPreview(project) {
 
 }
 
-
 /* =========================================
    КАРТОЧКА ПРОЕКТА
 ========================================= */
@@ -331,7 +290,6 @@ function createProjectCard(project) {
 
       </div>
 
-
       <div class="project-card__body">
 
         <div class="project-card__category">
@@ -344,13 +302,11 @@ function createProjectCard(project) {
           ${project.description}
         </p>
 
-
         <div class="project-card__bottom">
 
           <span class="project-card__type">
             ${project.type}
           </span>
-
 
           <div class="project-card__actions">
 
@@ -361,7 +317,6 @@ function createProjectCard(project) {
             >
               Подробнее ↗
             </button>
-
 
             <button
               type="button"
@@ -384,8 +339,6 @@ function createProjectCard(project) {
 
 }
 
-
-
 /* =========================================
    ОТОБРАЖЕНИЕ КАТАЛОГА
 ========================================= */
@@ -400,47 +353,32 @@ function renderProjects() {
       activeFilter === "all" ||
       project.category === activeFilter;
 
-
     const searchableText = [
-
       project.title,
       project.categoryName,
       project.type,
       project.description,
       project.status
-
-    ]
-      .join(" ")
-      .toLowerCase();
-
+    ].join(" ").toLowerCase();
 
     const matchesSearch =
       searchableText.includes(searchQuery.toLowerCase());
-
 
     return matchesCategory && matchesSearch;
 
   });
 
-
   projectsGrid.innerHTML = filteredProjects
     .map(createProjectCard)
     .join("");
 
-
   if (catalogEmpty) {
-
     catalogEmpty.hidden = filteredProjects.length !== 0;
-
   }
 
-  if (typeof initRevealAnimations === "function") {
-    initRevealAnimations();
-  }
+  initRevealAnimations();
 
 }
-
-
 
 /* =========================================
    ФИЛЬТРАЦИЯ КАТАЛОГА
@@ -452,7 +390,6 @@ function setActiveFilter(filter) {
 
   const filterButtons = document.querySelectorAll(".filter-button");
 
-
   filterButtons.forEach((button) => {
 
     button.classList.toggle(
@@ -462,11 +399,9 @@ function setActiveFilter(filter) {
 
   });
 
-
   renderProjects();
 
 }
-
 
 if (catalogFilters) {
 
@@ -481,8 +416,6 @@ if (catalogFilters) {
   });
 
 }
-
-
 
 /* =========================================
    ПОИСК ПРОЕКТОВ
@@ -500,8 +433,6 @@ if (catalogSearch) {
 
 }
 
-
-
 /* =========================================
    ПЕРЕХОДЫ ИЗ РАЗДЕЛА НАПРАВЛЕНИЙ
 ========================================= */
@@ -518,8 +449,6 @@ document.querySelectorAll("[data-direction]").forEach((link) => {
 
 });
 
-
-
 /* =========================================
    ОКНО С ПОДРОБНОСТЯМИ ПРОЕКТА
 ========================================= */
@@ -530,59 +459,78 @@ function openProjectModal(projectId) {
     (item) => item.id === Number(projectId)
   );
 
-
   if (!project || !projectModal) return;
 
+  if (modalVisual) {
 
-  modalVisual.className =
-    `modal__visual project-preview--${project.previewClass}`;
+    modalVisual.className =
+      `modal__visual project-preview--${project.previewClass}`;
 
-
-  modalVisual.innerHTML = `
-    <span>${project.previewLabel}</span>
-  `;
-
-
-  modalMeta.textContent = project.categoryName;
-
-  modalTitle.textContent = project.title;
-
-  modalDescription.textContent = project.description;
-
-  modalType.textContent = project.type;
-
-  modalStatus.textContent = project.status;
-
-
-  modalOrder.dataset.projectName = project.title;
-
-  modalOrder.href = "#contact";
-
-
-  if (project.demoUrl) {
-
-    modalDemo.href = project.demoUrl;
-    modalDemo.hidden = false;
-
-  } else {
-
-    modalDemo.removeAttribute("href");
-    modalDemo.hidden = true;
+    modalVisual.innerHTML = project.image
+      ? `
+        <img
+          src="${project.image}"
+          alt="${project.imageAlt || project.title}"
+          loading="lazy"
+        >
+      `
+      : `<span>${project.previewLabel}</span>`;
 
   }
 
+  if (modalMeta) {
+    modalMeta.textContent = project.categoryName;
+  }
+
+  if (modalTitle) {
+    modalTitle.textContent = project.title;
+  }
+
+  if (modalDescription) {
+    modalDescription.textContent = project.description;
+  }
+
+  if (modalType) {
+    modalType.textContent = project.type;
+  }
+
+  if (modalStatus) {
+    modalStatus.textContent = project.status;
+  }
+
+  if (modalOrder) {
+
+    modalOrder.dataset.projectName = project.title;
+    modalOrder.href = "#contact";
+
+  }
+
+  if (modalDemo) {
+
+    if (project.demoUrl) {
+
+      modalDemo.href = project.demoUrl;
+      modalDemo.hidden = false;
+
+    } else {
+
+      modalDemo.removeAttribute("href");
+      modalDemo.hidden = true;
+
+    }
+
+  }
 
   projectModal.classList.add("is-open");
-
   projectModal.setAttribute("aria-hidden", "false");
 
   document.body.classList.add("modal-open");
 
-  modalClose.focus();
+  if (modalClose) {
+    modalClose.focus();
+  }
 
 }
-
-
 
 /* =========================================
    ЗАКРЫТИЕ ОКНА ПРОЕКТА
@@ -593,13 +541,11 @@ function closeProjectModal() {
   if (!projectModal) return;
 
   projectModal.classList.remove("is-open");
-
   projectModal.setAttribute("aria-hidden", "true");
 
   document.body.classList.remove("modal-open");
 
 }
-
 
 if (modalClose) {
 
@@ -607,33 +553,25 @@ if (modalClose) {
 
 }
 
-
 if (projectModal) {
 
   projectModal.addEventListener("click", (event) => {
 
     if (event.target.matches("[data-close-modal]")) {
-
       closeProjectModal();
-
     }
 
   });
 
 }
 
-
 document.addEventListener("keydown", (event) => {
 
   if (event.key === "Escape") {
-
     closeProjectModal();
-
   }
 
 });
-
-
 
 /* =========================================
    ОБРАБОТКА КНОПОК В КАРТОЧКАХ
@@ -642,9 +580,6 @@ document.addEventListener("keydown", (event) => {
 if (projectsGrid) {
 
   projectsGrid.addEventListener("click", (event) => {
-
-
-    /* Кнопка подробного просмотра */
 
     const detailsButton = event.target.closest("[data-open-project]");
 
@@ -656,9 +591,6 @@ if (projectsGrid) {
 
     }
 
-
-    /* Кнопка просмотра опубликованного сайта */
-
     const demoButton = event.target.closest("[data-open-demo]");
 
     if (demoButton) {
@@ -666,7 +598,6 @@ if (projectsGrid) {
       const project = projects.find(
         (item) => item.id === Number(demoButton.dataset.openDemo)
       );
-
 
       if (project && project.demoUrl) {
 
@@ -684,8 +615,6 @@ if (projectsGrid) {
 
 }
 
-
-
 /* =========================================
    ЗАКАЗ ПРОЕКТА ИЗ ОКНА ПОДРОБНОСТЕЙ
 ========================================= */
@@ -695,24 +624,17 @@ if (modalOrder) {
   modalOrder.addEventListener("click", () => {
 
     const projectName = modalOrder.dataset.projectName;
-
     const projectInput = document.getElementById("clientProject");
 
-
     if (projectName && projectInput) {
-
       projectInput.value = projectName;
-
     }
-
 
     closeProjectModal();
 
   });
 
 }
-
-
 
 /* =========================================
    ВЫБОР ФОРМАТА СОТРУДНИЧЕСТВА
@@ -723,21 +645,15 @@ document.querySelectorAll("[data-format]").forEach((link) => {
   link.addEventListener("click", () => {
 
     const format = link.dataset.format;
-
     const formatSelect = document.getElementById("clientFormat");
 
-
     if (formatSelect) {
-
       formatSelect.value = format;
-
     }
 
   });
 
 });
-
-
 
 /* =========================================
    МОБИЛЬНОЕ МЕНЮ
@@ -748,13 +664,11 @@ function closeMobileMenu() {
   if (!mainNav || !menuToggle) return;
 
   mainNav.classList.remove("is-open");
-
   menuToggle.classList.remove("is-active");
 
   menuToggle.setAttribute("aria-expanded", "false");
 
 }
-
 
 if (menuToggle && mainNav) {
 
@@ -771,7 +685,6 @@ if (menuToggle && mainNav) {
 
   });
 
-
   mainNav.querySelectorAll("a").forEach((link) => {
 
     link.addEventListener("click", closeMobileMenu);
@@ -779,8 +692,6 @@ if (menuToggle && mainNav) {
   });
 
 }
-
-
 
 /* =========================================
    УВЕДОМЛЕНИЯ ФОРМЫ
@@ -797,23 +708,15 @@ function showFormNotice(message, type) {
     "is-success"
   );
 
-
   if (type === "error") {
-
     formNotice.classList.add("is-error");
-
   }
 
-
   if (type === "success") {
-
     formNotice.classList.add("is-success");
-
   }
 
 }
-
-
 
 /* =========================================
    ОТПРАВКА ЗАЯВКИ
@@ -825,35 +728,30 @@ if (contactForm) {
 
     event.preventDefault();
 
-
     const formData = new FormData(contactForm);
-
 
     const name = String(
       formData.get("name") || ""
     ).trim();
 
-
     const contact = String(
       formData.get("contact") || ""
     ).trim();
-
 
     const project = String(
       formData.get("project") || ""
     ).trim();
 
-
     const format = String(
       formData.get("format") || ""
     ).trim();
-
 
     const message = String(
       formData.get("message") || ""
     ).trim();
 
 
+    /* ПРОВЕРКА ОБЯЗАТЕЛЬНЫХ ПОЛЕЙ */
 
     if (!name || !contact) {
 
@@ -866,73 +764,65 @@ if (contactForm) {
 
     }
 
-
-
-    if (!SITE_CONFIG.contactEmail) {
-
-      showFormNotice(
-        "Форма пока не подключена. Укажите адрес для приёма заявок в настройках файла script.js.",
-        "error"
-      );
-
-      return;
-
-    }
-
-
+    /* ФОРМИРОВАНИЕ ТЕМЫ ПИСЬМА */
 
     const subject = encodeURIComponent(
       `Заявка с сайта ДИЗАЙНПЛЮСКОД — ${project || "Новый проект"}`
     );
 
 
-    const body = encodeURIComponent(
+    /* ФОРМИРОВАНИЕ СОДЕРЖАНИЯ ПИСЬМА */
 
-      [
+    const body = encodeURIComponent([
 
-        "Новая заявка с сайта ДИЗАЙНПЛЮСКОД",
+      "НОВАЯ ЗАЯВКА С САЙТА ДИЗАЙНПЛЮСКОД",
 
-        "",
+      "",
 
-        `Имя: ${name}`,
+      `Имя: ${name}`,
 
-        `Контакт: ${contact}`,
+      `Контакт: ${contact}`,
 
-        `Проект: ${project || "Не указан"}`,
+      `Проект: ${project || "Не указан"}`,
 
-        `Формат: ${format || "Не указан"}`,
+      `Формат сотрудничества: ${format || "Не указан"}`,
 
-        "",
+      "",
 
-        "Комментарий:",
+      "Комментарий:",
 
-        message || "Не указан"
+      message || "Не указан",
 
-      ].join("\n")
+      "",
 
-    );
+      "Источник: сайт ДИЗАЙНПЛЮСКОД"
 
+    ].join("\n"));
+
+
+    /* СОЗДАНИЕ MAILTO */
 
     const mailtoLink =
-
       `mailto:${SITE_CONFIG.contactEmail}` +
+      `?subject=${subject}` +
+      `&body=${body}`;
 
-      `?subject=${subject}&body=${body}`;
 
-
-    window.location.href = mailtoLink;
-
+    /* УВЕДОМЛЕНИЕ ПОЛЬЗОВАТЕЛЯ */
 
     showFormNotice(
-      "Откройте почтовое приложение и отправьте подготовленное письмо.",
+      "Заявка подготовлена. Отправьте письмо через открывшееся почтовое приложение.",
       "success"
     );
+
+
+    /* ОТКРЫТИЕ ПОЧТОВОГО ПРИЛОЖЕНИЯ */
+
+    window.location.href = mailtoLink;
 
   });
 
 }
-
-
 
 /* =========================================
    ТЕКУЩИЙ ГОД
@@ -946,10 +836,9 @@ if (currentYear) {
 
 }
 
-
-
 /* =========================================
-   СКРОЛЛ НАВЕРХ (логотип и кнопка «Наверх»)
+   СКРОЛЛ НАВЕРХ
+   ЛОГОТИП И КНОПКА «НАВЕРХ»
 ========================================= */
 
 document.querySelectorAll('a[href="#top"]').forEach((link) => {
@@ -973,8 +862,6 @@ document.querySelectorAll('a[href="#top"]').forEach((link) => {
 
 });
 
-
-
 /* =========================================
    ШАПКА ПРИ СКРОЛЛЕ
 ========================================= */
@@ -985,19 +872,20 @@ function updateHeaderOnScroll() {
 
   if (!siteHeader) return;
 
-  if (window.scrollY > 24) {
-    siteHeader.classList.add("is-scrolled");
-  } else {
-    siteHeader.classList.remove("is-scrolled");
-  }
+  siteHeader.classList.toggle(
+    "is-scrolled",
+    window.scrollY > 24
+  );
 
 }
 
-window.addEventListener("scroll", updateHeaderOnScroll, { passive: true });
+window.addEventListener(
+  "scroll",
+  updateHeaderOnScroll,
+  { passive: true }
+);
 
 updateHeaderOnScroll();
-
-
 
 /* =========================================
    ПРЕМИАЛЬНЫЕ АНИМАЦИИ ПОЯВЛЕНИЯ
@@ -1029,8 +917,18 @@ function initRevealAnimations() {
 
   if (prefersReducedMotion) {
 
-    document.querySelectorAll(revealSelector).forEach((el) => {
-      el.classList.add("is-visible");
+    document.querySelectorAll(revealSelector).forEach((element) => {
+      element.classList.add("is-visible");
+    });
+
+    return;
+
+  }
+
+  if (!("IntersectionObserver" in window)) {
+
+    document.querySelectorAll(revealSelector).forEach((element) => {
+      element.classList.add("is-visible");
     });
 
     return;
@@ -1050,6 +948,7 @@ function initRevealAnimations() {
         if (entry.isIntersecting) {
 
           entry.target.classList.add("is-visible");
+
           revealObserver.unobserve(entry.target);
 
         }
@@ -1065,45 +964,48 @@ function initRevealAnimations() {
 
   );
 
-  document.querySelectorAll(revealSelector).forEach((el, index) => {
+  document.querySelectorAll(revealSelector).forEach((element, index) => {
 
-    if (el.classList.contains("is-visible")) return;
+    if (element.classList.contains("is-visible")) return;
 
-    el.classList.add("reveal");
+    element.classList.add("reveal");
 
     const delay = Math.min(index % 6, 5) * 60;
-    el.style.setProperty("--reveal-delay", `${delay}ms`);
 
-    revealObserver.observe(el);
+    element.style.setProperty(
+      "--reveal-delay",
+      `${delay}ms`
+    );
+
+    revealObserver.observe(element);
 
   });
 
 }
 
-
-
 /* =========================================
-   ЗАПУСК САЙТА
-========================================= */
-
-renderProjects();
-initRevealAnimations();
-
-/* =========================================
-   СОГЛАСИЕ COOKIE И НАСТРОЙКИ КОНФИДЕНЦИАЛЬНОСТИ
+   СОГЛАСИЕ COOKIE И НАСТРОЙКИ
+   КОНФИДЕНЦИАЛЬНОСТИ
 ========================================= */
 
 (function initCookiePreferences() {
+
   const notice = document.getElementById("cookieNotice");
   const acceptButton = document.getElementById("cookieAccept");
   const rejectButton = document.getElementById("cookieReject");
+
   const settings = document.getElementById("privacySettings");
+
   const openSettingsButton = document.getElementById("cookieSettingsOpen");
   const reopenSettingsButton = document.getElementById("privacySettingsReopen");
+
   const closeSettingsButton = document.getElementById("privacySettingsClose");
+
   const saveSettingsButton = document.getElementById("cookieSaveSettings");
   const rejectSettingsButton = document.getElementById("cookieRejectSettings");
+
   const optionalCookies = document.getElementById("optionalCookies");
+
   const storageKey = "dpcCatalogCookieConsent";
 
   if (!notice || !settings) return;
@@ -1111,66 +1013,296 @@ initRevealAnimations();
   let savedConsent = null;
 
   try {
+
     savedConsent = localStorage.getItem(storageKey);
+
   } catch (error) {
+
     savedConsent = null;
+
   }
 
-  if (!savedConsent) {
-    notice.hidden = false;
-  } else {
-    notice.hidden = true;
-  }
+  notice.hidden = Boolean(savedConsent);
+
+
+  /* СОХРАНЕНИЕ ВЫБОРА */
 
   function saveConsent(allowOptional) {
+
     const value = allowOptional ? "accepted" : "rejected";
 
     try {
+
       localStorage.setItem(storageKey, value);
+
     } catch (error) {
-      // При недоступном localStorage выбор действует до закрытия страницы.
+
+      // Выбор действует до закрытия страницы,
+      // если localStorage недоступен.
+
     }
 
     notice.hidden = true;
+
     closeSettings();
+
   }
+
+  /* ОТКРЫТИЕ НАСТРОЕК */
 
   function openSettings() {
-    let current = null;
 
-    try {
-      current = localStorage.getItem(storageKey);
-    } catch (error) {
-      current = null;
+    if (optionalCookies) {
+
+      let current = null;
+
+      try {
+
+        current = localStorage.getItem(storageKey);
+
+      } catch (error) {
+
+        current = null;
+
+      }
+
+      optionalCookies.checked = current === "accepted";
+
     }
 
-    optionalCookies.checked = current === "accepted";
     settings.classList.add("is-open");
+
     settings.setAttribute("aria-hidden", "false");
+
     document.body.style.overflow = "hidden";
+
   }
+
+  /* ЗАКРЫТИЕ НАСТРОЕК */
 
   function closeSettings() {
+
     settings.classList.remove("is-open");
+
     settings.setAttribute("aria-hidden", "true");
+
     document.body.style.overflow = "";
+
   }
 
-  acceptButton?.addEventListener("click", () => saveConsent(true));
-  rejectButton?.addEventListener("click", () => saveConsent(false));
+  /* КНОПКИ COOKIE */
+
+  acceptButton?.addEventListener("click", () => {
+    saveConsent(true);
+  });
+
+  rejectButton?.addEventListener("click", () => {
+    saveConsent(false);
+  });
+
   openSettingsButton?.addEventListener("click", openSettings);
+
   reopenSettingsButton?.addEventListener("click", openSettings);
+
   closeSettingsButton?.addEventListener("click", closeSettings);
-  saveSettingsButton?.addEventListener("click", () => saveConsent(optionalCookies.checked));
-  rejectSettingsButton?.addEventListener("click", () => saveConsent(false));
+
+  saveSettingsButton?.addEventListener("click", () => {
+    saveConsent(Boolean(optionalCookies?.checked));
+  });
+
+  rejectSettingsButton?.addEventListener("click", () => {
+    saveConsent(false);
+  });
+
+
+  /* ЗАКРЫТИЕ ПО КНОПКАМ ИЗ РАЗМЕТКИ */
 
   settings.querySelectorAll("[data-close-privacy-settings]").forEach((element) => {
+
     element.addEventListener("click", closeSettings);
+
   });
 
+  /* ЗАКРЫТИЕ ПО ESCAPE */
+
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && settings.classList.contains("is-open")) {
+
+    if (
+      event.key === "Escape" &&
+      settings.classList.contains("is-open")
+    ) {
+
       closeSettings();
+
     }
+
   });
+
 })();
+
+/* =========================================
+   ТИПОГРАФИКА
+   НЕРАЗРЫВНЫЕ ПРОБЕЛЫ
+========================================= */
+
+function fixTypography(root = document.body) {
+
+  if (!root) return;
+
+  const shortWords = [
+    "а", "и", "но", "да", "или", "либо",
+    "в", "во", "на", "за", "из", "изо",
+    "к", "ко", "с", "со", "у", "о", "об",
+    "от", "до", "по", "при", "без", "для",
+    "над", "под", "про", "через", "между",
+    "перед", "после"
+  ];
+
+  const escapedWords = shortWords.map((word) => {
+
+    return word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+  });
+
+  const pattern = new RegExp(
+    `(^|[\\s(«„])(${escapedWords.join("|")})\\s+(?=[а-яёa-z0-9«„])`,
+    "giu"
+  );
+
+  const walker = document.createTreeWalker(
+    root,
+    NodeFilter.SHOW_TEXT,
+    {
+
+      acceptNode(node) {
+
+        const parent = node.parentElement;
+
+        if (!parent) {
+          return NodeFilter.FILTER_REJECT;
+        }
+
+        if (
+          parent.closest(
+            "script, style, noscript, textarea, input, select, option, code, pre, svg"
+          )
+        ) {
+
+          return NodeFilter.FILTER_REJECT;
+
+        }
+
+        if (!node.nodeValue.trim()) {
+          return NodeFilter.FILTER_REJECT;
+        }
+
+        return NodeFilter.FILTER_ACCEPT;
+
+      }
+
+    }
+  );
+
+  const textNodes = [];
+
+  while (walker.nextNode()) {
+
+    textNodes.push(walker.currentNode);
+
+  }
+
+  textNodes.forEach((node) => {
+
+    node.nodeValue = node.nodeValue.replace(
+      pattern,
+      "$1$2\u00A0"
+    );
+
+  });
+
+}
+
+/* =========================================
+   НАБЛЮДЕНИЕ ЗА ДИНАМИЧЕСКИМ КОНТЕНТОМ
+========================================= */
+
+let typographyObserver = null;
+
+function initTypographyObserver() {
+
+  if (!document.body) return;
+
+  if (!("MutationObserver" in window)) return;
+
+  if (typographyObserver) {
+    typographyObserver.disconnect();
+  }
+
+  typographyObserver = new MutationObserver((mutations) => {
+
+    mutations.forEach((mutation) => {
+
+      mutation.addedNodes.forEach((node) => {
+
+        if (node.nodeType === Node.TEXT_NODE) {
+
+          const parent = node.parentElement;
+
+          if (parent) {
+            fixTypography(parent);
+          }
+
+        }
+
+        if (node.nodeType === Node.ELEMENT_NODE) {
+
+          fixTypography(node);
+
+        }
+
+      });
+
+    });
+
+  });
+
+  typographyObserver.observe(document.body, {
+    childList: true,
+    subtree: true
+  });
+
+}
+
+/* =========================================
+   ЗАПУСК ВСЕХ ФУНКЦИЙ
+========================================= */
+
+function initSite() {
+
+  renderProjects();
+
+  initRevealAnimations();
+
+  fixTypography();
+
+  initTypographyObserver();
+
+  updateHeaderOnScroll();
+
+}
+
+/* =========================================
+   ЗАПУСК САЙТА
+========================================= */
+
+if (document.readyState === "loading") {
+
+  document.addEventListener("DOMContentLoaded", initSite, {
+    once: true
+  });
+
+} else {
+
+  initSite();
+
+}
